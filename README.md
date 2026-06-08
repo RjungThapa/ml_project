@@ -55,17 +55,12 @@ Note: Dataset is excluded from the repository due to size constraints.
 ## Project Structure
 
 ml_project/
-├── assets/               # Visualizations and plots
-├── data/                 # Dataset (excluded via .gitignore)
-├── models/               # Saved trained models (.joblib)
-├── notebooks/            # Jupyter notebook (main workflow)
-├── reports/              # Final report PDF
-├── src/                  # Modular source code
-│   ├── data_preprocessing.py
-│   ├── feature_engineering.py
-│   ├── train.py
-│   ├── evaluate.py
-│   └── model_utils.py
+├── assets/
+├── data/
+├── models/
+├── notebooks/
+├── reports/
+├── src/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
