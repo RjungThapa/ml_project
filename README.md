@@ -54,16 +54,7 @@ Note: Dataset is excluded from the repository due to size constraints.
 
 ## Project Structure
 
-ml_project/
-├── assets/
-├── data/
-├── models/
-├── notebooks/
-├── reports/
-├── src/
-├── requirements.txt
-├── README.md
-└── .gitignore
+`ml_project/` → `assets/` → `data/` → `models/` → `notebooks/` → `reports/` → `src/` → `requirements.txt` → `README.md` → `.gitignore`
 
 ---
 
